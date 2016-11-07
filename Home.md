@@ -1,0 +1,1 @@
+In this wiki we will be testing the design and structure of the GitHub wiki, to be used for a online DHIS2 Curriculum.
